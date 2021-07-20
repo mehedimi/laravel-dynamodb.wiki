@@ -34,5 +34,7 @@
 | Atomic Counter (increment, decrement)   | :heavy_check_mark:        |
 | Projection Expression   | :heavy_check_mark:        |
 | Raw Expression   | :heavy_check_mark:        |
-| Exclusive Start Key   | :x:        |
+| Exclusive Start Key   | :heavy_check_mark:        |
+| Chunk   | :heavy_check_mark:        |
+
 
