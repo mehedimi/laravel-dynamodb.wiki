@@ -5,9 +5,10 @@
 
 | Feature (Query Builder)      | Status |
 | ----------- | ----------- |
-| Batch Get Item     | :x:       |
+| Get Item Batch    | :heavy_check_mark:       |
 | Batch Get Item Async    | :x:       |
-| Batch Write Item     | :x:       |
+| Put Item Batch     | :heavy_check_mark:       |
+| Delete Item Batch     | :heavy_check_mark:       |
 | Batch Write Item Async    | :x:       |
 | Database table prefix      | :heavy_check_mark:       |
 | Get Item     | :heavy_check_mark:       |
