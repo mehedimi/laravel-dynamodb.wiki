@@ -13,6 +13,7 @@
 | Database table prefix      | :heavy_check_mark:       |
 | Get Item     | :heavy_check_mark:       |
 | Get Item Async    | :x:       |
+| Pagination     | :x:       |
 | Insert   | :heavy_check_mark:        |
 | Insert Async   | :x:        |
 | Update (add, set, remove, delete)     | :heavy_check_mark:       |
